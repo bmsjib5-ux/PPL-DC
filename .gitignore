@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+
+# Sensitive config (DB credentials)
+hosxp-config.json
+db-config.enc
+db-config.json
+
+# Session data
+.sessions.json
+
+# Temp files
+nul
+*.log

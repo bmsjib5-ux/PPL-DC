@@ -1,0 +1,759 @@
+# HOSxP Database Table Reference
+# บันทึกเมื่อ: 2025-12-18
+# สำหรับใช้อ้างอิงใน Project ต่างๆ
+
+================================================================================
+0. TABLE หลักในระบบ HOSxP (Core Tables)
+================================================================================
+SHOW CREATE TABLE ipt_chart_scan;
+SHOW CREATE TABLE patient;
+SHOW CREATE TABLE ipt;
+SHOW CREATE TABLE ipt_chart_scan_type;
+
+================================================================================
+1. TABLE ระบบ Login และสิทธิ์ผู้ใช้
+================================================================================
+## Officer Group & Access
+- officer_group
+- officer_group_module_access
+- officer_group_task_access
+
+## Doctor
+- doctor
+- doctor_position		
+- doctor_position_list
+- doctor_hospital_list
+
+## Officer
+- officer
+- officer_group_list
+- officer_hospital_department
+- officer_department
+
+## OPD User
+- opduser
+
+## Department
+- kskdepartment
+- kskdepartment_icon
+
+================================================================================
+2. TABLE สำหรับ Backup/Edit (System Settings)
+================================================================================
+## System Settings
+- system_setting_list
+- system_setting_package
+- system_setting_module
+
+## Hospital Structure
+- hospital_department
+- spclty
+- kskdepartment
+- kskdepartment_icon
+- clinic
+
+## Location/Address
+- hospcode
+- thaiaddress
+- nhso_adp_code
+
+## Income & Billing
+- income
+- sub_income
+- income_group
+- income_report2
+- nondrugitems
+- nondrugitems_type
+- pttype_items_price
+- pttype_items_price_inc
+- pttype_item_price_summary
+
+## Operation Codes (ER/IPD)
+- er_oper_code
+- er_oper_code_area
+- psych_items
+- physic_items
+- ipt_oper_code
+
+## Diagnosis
+- diagtype
+- dttm
+- dtarea
+
+## Drug Items
+- drugitems
+- drugitems_search
+- drugitems_pharmacology
+- drugitems_ref_code
+- drugitems_pttype
+- drugitems_property
+- drugusage ***
+- opi_time_code
+- opi_usage_code
+- opi_usage_unit_code
+- opi_frequency_code
+- opi_dose_usage_unit
+- opd_allergy_alert_type
+
+## TMT (Thai Medicines Terminology)
+- tmt_gp_to_tp
+- tmt_sub_to_vtm
+- tmt_vtm_to_gp
+- tmt_gp_code
+- tmt_substance_code
+- tmt_tp_code
+- tmt_tpu_code
+
+## Lab
+- lab_form
+- lab_form_head
+- lab_items
+- lab_items_group
+- lab_items_sub_group
+- lab_items_sub_group_list
+- lab_specimen_items
+- lab_staff
+- lab_items_doctor
+- lab_form_event
+- sys_lab_link
+- lab_items_user_group
+- lab_form_item
+
+## X-Ray
+- xray_form_head
+- xray_items
+- xray_items_group
+- xray_damage
+- xray_film
+- xray_rent_reason
+- xray_room
+
+## Checkup
+- ckup_prog
+- ckup_prog_detail
+- ckup_prog_service
+- ckup_room_service
+- ckup_service
+- ckup_service_detail
+- ovst_oper_type
+
+## Operation/Surgery
+- operation_item
+- operation_anes_oper
+- operation_anes_dct_pos
+- operation_anes_phy_status
+- operation_anes_physical_status
+- operation_anes_technique
+- operation_circulation
+- operation_complication
+- operation_consciousness
+- operation_position
+- operation_recovery_activity_type
+- operation_recovery_dch
+- operation_respiration
+- operation_room
+- operation_screen_o2_sat
+- operation_patient_position
+- operation_type
+- operation_satf_type
+- operation_airway_problem
+- operation_wound
+- operation_visit_sym
+- oper_recovery_pat_stat_type
+- operation_emergency
+- operation_list_anes_type
+
+## Health Medical
+- health_med_doctor
+- health_med_operation_item
+- health_med_operation_code
+- health_med_operation_item_organ
+
+## Patient Type & Price
+- pttype
+- pttype_service_charge
+- income_discount
+- pttype_price_policy_type
+- pttype_price_group
+- provis_instype
+- pcode
+- pttype_nhso_subinscl
+
+## Officer/User Management
+- officer_module
+- officer_task
+- officer_group
+- officer_group_module_access
+- officer_group_task_access
+- doctor
+- doctor_position
+- doctor_position_list
+- doctor_position_std
+- doctor_hospital_list
+- emp
+- officer
+- officer_group_list
+- officer_hospital_department
+- officer_department
+- opduser
+
+## Ward/Room/Bed (IPD)
+- ward
+- roomno	
+- roomtype
+- bedno
+- dchstts
+- dchtype
+- iptbedmove_reason
+
+## Appointment
+- oapp_cause
+- oapp_cause_depcode
+- oapp_perform
+- oapp_contact
+- oapp_perform_depcode
+- oapp_grant
+
+## Lab Related
+- lab_abort_type
+- vital_sign
+- ovstost
+- ovstist
+
+## Nutrition
+- nutrition_food
+- nutrition_food_sub_day
+- nutrition_food_day
+- nutrition_food_sub_type
+- nutrition_food_disease
+- nutrition_food_supply
+- nutrition_food_group
+- nutrition_food_ingredient
+- nutrition_food_pur_type
+- nutrition_food_special
+- nutrition_food_unit
+- nutri_consult_status
+- nutri_consult_sub_type
+- nutri_consult_type
+
+## Blood Bank
+- blb_blood_items_type
+- blb_bag_type
+- blb_blood_items
+- blb_centrifuge_type
+- blb_blood_grouping_type
+- blb_blood_origin_type
+- blb_donation_center
+- blb_donation_association
+- blb_request_type
+- blb_discharge_type
+
+## Labour/Delivery
+- infant_delivery_type
+- labour_complication
+
+## IPD Nursing
+- ipd_nurse_note_type
+- physic_items
+- ckup_eye_va_level_type
+- clinic_subtype
+- pe_code
+- doctor_pe_template
+- doctor_operation_tpl
+- doctor_icd10
+
+## ICD-10
+- icd101
+- icd_codemap
+- icd10_cross_check
+
+## Medication Template
+- medication_template
+- medication_template_detail
+
+## Psychiatry
+- physic_type
+- psych_acuity_type
+- psych_addict_cause
+- psych_addict_frequency
+- psych_addict_period
+- psych_addict_type
+- psych_addict_use
+- psych_assess_answer
+- psych_assess_bdi_type
+- psych_assess_cdi_type
+- psych_assess_disabled_level
+- psych_assess_iq_level
+- psych_assess_mmse_type
+- psych_assess_question
+- psych_assess_setting
+- psych_assess_setting_type
+- psych_assess_topic
+- psych_baby_health_type
+- psych_doctor_position
+- psych_event_assess_type
+- psych_event_consult_items
+- psych_group_treatment
+- psych_haste_type
+- psych_instr_recip_type
+- psych_instr_result_type
+- psych_instr_type
+- psych_issue_refer_type
+- psych_items
+- psych_labour_meth_type
+- psych_labour_type
+- psych_mdp_issue_match
+- psych_mdp_reason_match
+- psych_mdp_type
+- psych_plan_status
+- psych_preg_type
+- psych_reason_refer_type
+- psych_refer_st_status
+- psych_smi_status
+- psych_smi_type
+- psych_social_prob_group
+- psych_social_prob_items
+
+## Clinic & Vaccine
+- hosxp_clinic_type
+- person_vaccine
+- epi_vaccine
+- wbc_vaccine
+- anc_lab
+- anc_service
+- student_vaccine
+
+## Master Data
+- religion
+- women_birth_control
+- scan_type
+- pname
+- education
+- ovstost
+- holiday
+- visit_time_type
+- visit_type
+- rpt_504_name
+- village_school_class
+- thaiaddress
+
+## Report Template
+- reporttemplate
+- reporttemplate_print
+- reporttemplate_parameter
+
+## OPD Screen
+- opdscreen_fp_type
+- ovstist
+- ovstost
+- lab_form_group_type
+- physic_consult_for
+- smoking_type
+- drinking_type
+
+## ARV (HIV/AIDS)
+- arv_drug_effect_items
+- arv_drug_effect_list
+- arv_drug_resist
+- arv_drug_resist_group
+- arv_lab
+- arv_lab_map
+
+## Radiology Request
+- rad_request_form
+- rad_request_pathogen_type
+- rad_request_reason
+- rad_request_specimen_type
+
+## Person/House Registration
+- house_regist_type
+- person_vaccine
+- epi_vaccine
+
+## DM/HT Foot Screening
+- dmht_foot_scr_die_skin
+- dmht_foot_scr_dor_pedis
+- dmht_foot_scr_footshape
+- dmht_foot_scr_hist_ampt
+- dmht_foot_scr_hist_sens
+- dmht_foot_scr_hist_ulcer
+- dmht_foot_scr_post_tib
+- dmht_foot_scr_sensory
+- dmht_foot_scr_skin_color
+- dmht_foot_scr_temp
+
+## Person Master
+- religion
+- person_labor_type
+- women_birth_control
+- education
+- person_vaccine
+- clinic_member_status
+- provis_typedis
+
+## OPD Screen/PE
+- opdscreen_advice_item
+- pe_image_list
+- cc_code
+- pe_code
+- history_list
+- pe_normal_type
+
+## System
+- printserver_list
+- visit_time_type
+
+================================================================================
+3. TABLE ค่าใช้จ่าย (Billing/Charge)
+================================================================================
+- nondrugitems
+- nondrugitems_type
+- pttype_item_price_summary
+- pttype_items_price
+- pttype_items_price_inc
+- pttype_items_price_tpl_list
+- pttype_items_price_tpl
+
+================================================================================
+4. TABLE ยา (Drug/Pharmacy)
+================================================================================
+## Drug Items
+- drugitems
+- drugitems_search
+- drugitems_pharmacology
+- drugitems_ref_code
+- drugitems_ingredient
+- drugitems_advice
+- drugitems_pttype
+- drugitems_property
+
+## Drug Usage
+- drugusage
+- opi_time_code
+- opi_usage_code
+- opi_usage_unit_code
+- opi_frequency_code
+- opi_dose_usage_unit
+- opd_allergy_alert_type
+
+## TMT (Thai Medicines Terminology)
+- tmt_gp_to_tp
+- tmt_sub_to_vtm
+- tmt_vtm_to_gp
+- tmt_gp_code
+- tmt_substance_code
+- tmt_tp_code
+- tmt_tpu_code
+
+## Drug Interaction
+- drug_interaction
+
+================================================================================
+END OF FILE
+================================================================================
+
+================================================================================
+## TABLE STRUCTURES (โครงสร้างตาราง)
+================================================================================
+
+### officer_group - กลุ่มเจ้าหน้าที่/สิทธิ์การใช้งาน
+```sql
+CREATE TABLE `officer_group` (
+  `officer_group_id` int(11) NOT NULL,
+  `officer_group_name` varchar(200) NOT NULL,
+  `officer_group_code` varchar(100) DEFAULT NULL,
+  `officer_module_list_text` varchar(2000) DEFAULT NULL,
+  `officer_task_list_text` varchar(3000) DEFAULT NULL,
+  PRIMARY KEY (`officer_group_id`),
+  UNIQUE KEY `ix_officer_group_name` (`officer_group_name`),
+  KEY `ix_officer_group_code` (`officer_group_code`)
+) ENGINE=MyISAM DEFAULT CHARSET=tis620;
+```
+
+| Column | Type | Description |
+|--------|------|-------------|
+| officer_group_id | int(11) | รหัสกลุ่มเจ้าหน้าที่ (PK) |
+| officer_group_name | varchar(200) | ชื่อกลุ่ม (Unique) |
+| officer_group_code | varchar(100) | รหัสกลุ่ม |
+| officer_module_list_text | varchar(2000) | รายการโมดูลที่เข้าถึงได้ |
+| officer_task_list_text | varchar(3000) | รายการ Task ที่ทำได้ |
+
+
+### officer_group_task_access - สิทธิ์การเข้าถึง Task ของกลุ่มเจ้าหน้าที่
+```sql
+CREATE TABLE `officer_group_task_access` (
+  `officer_group_task_access_id` int(11) NOT NULL,
+  `officer_group_id` int(11) NOT NULL,
+  `officer_task_id` int(11) NOT NULL,
+  `officer_operation_id` int(11) NOT NULL,
+  `staff` varchar(50) DEFAULT NULL,
+  `update_datetime` datetime DEFAULT NULL,
+  `can_view` char(1) DEFAULT NULL,
+  `can_add` char(1) DEFAULT NULL,
+  `can_edit` char(1) DEFAULT NULL,
+  `can_delete` char(1) DEFAULT NULL,
+  PRIMARY KEY (`officer_group_task_access_id`),
+  UNIQUE KEY `ix_task_uni` (`officer_task_id`,`officer_group_id`,`officer_operation_id`),
+  KEY `ix_staff` (`staff`),
+  KEY `ix_task_id` (`officer_task_id`),
+  KEY `ix_oper_id` (`officer_operation_id`),
+  KEY `ix_officer_group_id` (`officer_group_id`)
+) ENGINE=MyISAM DEFAULT CHARSET=tis620;
+```
+
+| Column | Type | Description |
+|--------|------|-------------|
+| officer_group_task_access_id | int(11) | PK |
+| officer_group_id | int(11) | FK → officer_group |
+| officer_task_id | int(11) | รหัส Task |
+| officer_operation_id | int(11) | รหัส Operation |
+| can_view | char(1) | สิทธิ์ดู (Y/N) |
+| can_add | char(1) | สิทธิ์เพิ่ม (Y/N) |
+| can_edit | char(1) | สิทธิ์แก้ไข (Y/N) |
+| can_delete | char(1) | สิทธิ์ลบ (Y/N) |
+
+---
+
+### officer_group_module_access - สิทธิ์การเข้าถึง Module ของกลุ่มเจ้าหน้าที่
+```sql
+CREATE TABLE `officer_group_module_access` (
+  `officer_group_module_access_id` int(11) NOT NULL,
+  `officer_group_id` int(11) NOT NULL,
+  `officer_module_id` int(11) NOT NULL,
+  `staff` varchar(50) DEFAULT NULL,
+  `update_datetime` datetime DEFAULT NULL,
+  PRIMARY KEY (`officer_group_module_access_id`),
+  UNIQUE KEY `ix_uni` (`officer_module_id`,`officer_group_id`),
+  KEY `ix_officer_group_id` (`officer_group_id`)
+) ENGINE=MyISAM DEFAULT CHARSET=tis620;
+```
+
+| Column | Type | Description |
+|--------|------|-------------|
+| officer_group_module_access_id | int(11) | PK |
+| officer_group_id | int(11) | FK → officer_group |
+| officer_module_id | int(11) | รหัส Module |
+| staff | varchar(50) | ผู้บันทึก |
+| update_datetime | datetime | วันที่อัพเดท |
+
+---
+
+### officer_hospital_department - เจ้าหน้าที่สังกัดแผนก
+```sql
+CREATE TABLE `officer_hospital_department` (
+  `officer_hospital_department_id` int(11) NOT NULL,
+  `officer_id` int(11) NOT NULL,
+  `hospital_department_id` int(11) NOT NULL,
+  PRIMARY KEY (`officer_hospital_department_id`),
+  UNIQUE KEY `ix_officer_uni` (`hospital_department_id`,`officer_id`),
+  KEY `ix_officer_id` (`officer_id`)
+) ENGINE=MyISAM DEFAULT CHARSET=tis620;
+```
+
+| Column | Type | Description |
+|--------|------|-------------|
+| officer_hospital_department_id | int(11) | PK |
+| officer_id | int(11) | FK → officer |
+| hospital_department_id | int(11) | FK → hospital_department |
+
+---
+
+### doctor - ข้อมูลแพทย์
+```sql
+CREATE TABLE `doctor` (
+  `code` varchar(15) NOT NULL,
+  `name` varchar(150) DEFAULT NULL,
+  `shortname` varchar(50) DEFAULT NULL,
+  `licenseno` varchar(50) DEFAULT NULL,
+  `department` varchar(250) DEFAULT NULL,
+  `jobposition` varchar(50) DEFAULT NULL,
+  `active` char(1) DEFAULT NULL,
+  `force_diagnosis` char(1) DEFAULT NULL,
+  `oldcode` varchar(25) DEFAULT NULL,
+  `search_keyword` varchar(25) DEFAULT NULL,
+  `cid` varchar(17) DEFAULT NULL,
+  `position_id` int(11) DEFAULT NULL,
+  `addrpart` varchar(20) DEFAULT NULL,
+  `moopart` varchar(20) DEFAULT NULL,
+  `zoipart` varchar(20) DEFAULT NULL,
+  `roadpart` varchar(20) DEFAULT NULL,
+  `tmbpart` varchar(20) DEFAULT NULL,
+  `amppart` varchar(20) DEFAULT NULL,
+  `chwpart` varchar(20) DEFAULT NULL,
+  `nationality` varchar(20) DEFAULT NULL,
+  `doctor_guid` varchar(38) DEFAULT NULL,
+  `allow_df_edit` char(1) DEFAULT NULL,
+  `force_icd_diagnosis` char(1) DEFAULT NULL,
+  `ename` varchar(200) DEFAULT NULL,
+  `spclty` char(2) DEFAULT NULL,
+  `clinic` char(3) DEFAULT NULL,
+  `doctor_department_id` int(11) DEFAULT NULL,
+  `name_soundex` varchar(150) DEFAULT NULL,
+  `chronic_staff` char(1) DEFAULT NULL,
+  `hos_guid` varchar(38) DEFAULT NULL,
+  `provider_type_code` varchar(3) DEFAULT NULL,
+  `sex` char(1) DEFAULT NULL,
+  `council_code` varchar(2) DEFAULT NULL,
+  `birth_date` date DEFAULT NULL,
+  `start_date` date DEFAULT NULL,
+  `finish_date` date DEFAULT NULL,
+  `move_from_hospcode` varchar(9) DEFAULT NULL,
+  `move_to_hospcode` varchar(9) DEFAULT NULL,
+  `update_datetime` datetime DEFAULT NULL,
+  `pname` varchar(50) DEFAULT NULL,
+  `lname` varchar(50) DEFAULT NULL,
+  `fname` varchar(100) DEFAULT NULL,
+  `emp_id` int(11) DEFAULT NULL,
+  `sub_spclty_id` int(11) DEFAULT NULL,
+  `doctor_type_id` int(11) DEFAULT NULL,
+  `hospital_list` varchar(200) DEFAULT NULL,
+  `license_issue_date` date DEFAULT NULL,
+  `license_expire_date` date DEFAULT NULL,
+  `use_app_slot` char(1) DEFAULT NULL,
+  `allow_online_appointment` char(1) DEFAULT NULL,
+  `queue_prefix` varchar(5) DEFAULT NULL,
+  `enable_qs_call` char(1) DEFAULT NULL,
+  `no_require_qs_slot` char(1) DEFAULT NULL,
+  `use_week_slot` char(1) DEFAULT NULL,
+  `can_approve_ipd_order` char(1) DEFAULT NULL,
+  `allow_appointment_over_slot` char(1) DEFAULT NULL,
+  `regist_no` varchar(50) DEFAULT NULL,
+  `line_notify_token` varchar(200) DEFAULT NULL,
+  `line_notify_ipd_lab_critical` char(1) DEFAULT NULL,
+  `force_pe_entry` char(1) DEFAULT NULL,
+  `force_provider_id_login` char(1) DEFAULT NULL,
+  `last_provider_id_login` datetime DEFAULT NULL,
+  `provider_id_name` varchar(100) DEFAULT NULL,
+  `provider_id_position` varchar(30) DEFAULT NULL,
+  PRIMARY KEY (`code`),
+  KEY `department` (`department`),
+  KEY `name` (`name`),
+  KEY `shortname` (`shortname`),
+  KEY `ix_licenseno` (`licenseno`),
+  KEY `ix_active` (`active`)
+) ENGINE=MyISAM DEFAULT CHARSET=tis620;
+```
+
+| Column | Type | Description |
+|--------|------|-------------|
+| code | varchar(15) | รหัสแพทย์ (PK) |
+| name | varchar(150) | ชื่อ-นามสกุล |
+| shortname | varchar(50) | ชื่อย่อ |
+| licenseno | varchar(50) | เลขที่ใบประกอบวิชาชีพ |
+| department | varchar(250) | แผนก |
+| jobposition | varchar(50) | ตำแหน่งงาน |
+| active | char(1) | สถานะใช้งาน (Y/N) |
+| cid | varchar(17) | เลขบัตรประชาชน |
+| spclty | char(2) | รหัสความเชี่ยวชาญ |
+| sex | char(1) | เพศ |
+| birth_date | date | วันเกิด |
+| start_date | date | วันที่เริ่มงาน |
+| finish_date | date | วันที่สิ้นสุด |
+| pname | varchar(50) | คำนำหน้า |
+| fname | varchar(100) | ชื่อ |
+| lname | varchar(50) | นามสกุล |
+| license_issue_date | date | วันออกใบอนุญาต |
+| license_expire_date | date | วันหมดอายุใบอนุญาต |
+| can_approve_ipd_order | char(1) | อนุมัติคำสั่งผู้ป่วยใน |
+
+---
+
+### doctor_hospital_list - แพทย์สังกัดแผนก
+```sql
+CREATE TABLE `doctor_hospital_list` (
+  `doctor_hospital_list_id` int(11) NOT NULL,
+  `doctor_code` varchar(10) DEFAULT NULL,
+  `hospital_department_id` int(11) DEFAULT NULL,
+  `note` text,
+  PRIMARY KEY (`doctor_hospital_list_id`)
+) ENGINE=MyISAM DEFAULT CHARSET=tis620;
+```
+
+| Column | Type | Description |
+|--------|------|-------------|
+| doctor_hospital_list_id | int(11) | PK |
+| doctor_code | varchar(10) | FK → doctor.code |
+| hospital_department_id | int(11) | FK → hospital_department |
+| note | text | หมายเหตุ |
+
+---
+
+### opduser - ผู้ใช้งานระบบ (Login)
+```sql
+CREATE TABLE `opduser` (
+  `loginname` varchar(250) NOT NULL,
+  `name` varchar(250) DEFAULT NULL,
+  `password` varchar(250) DEFAULT NULL,
+  `passweb` varchar(250) DEFAULT NULL,
+  `accessright` text,
+  `department` varchar(250) DEFAULT NULL,
+  `departmentposition` varchar(250) DEFAULT NULL,
+  `entryposition` varchar(250) DEFAULT NULL,
+  `picture` longblob,
+  `startfullscreen` char(1) DEFAULT NULL,
+  `doctorcode` varchar(15) DEFAULT NULL,
+  `drug_access_level` tinyint(4) DEFAULT NULL,
+  `groupname` varchar(250) DEFAULT NULL,
+  `visible_menu` text,
+  `viewallmenu` char(1) DEFAULT NULL,
+  `lab_staff` char(1) DEFAULT NULL,
+  `hospital_department_id` int(11) DEFAULT NULL,
+  `nhso_user` varchar(250) DEFAULT NULL,
+  `nhso_password` varchar(250) DEFAULT NULL,
+  `max_station` int(11) DEFAULT NULL,
+  `show_tip` char(1) DEFAULT NULL,
+  `password_expire_date` date DEFAULT NULL,
+  `password_recheck_date` int(11) DEFAULT NULL,
+  `new_password_date` date DEFAULT NULL,
+  `check_lab_password` char(1) DEFAULT NULL,
+  `pcu_user` char(1) DEFAULT NULL,
+  `account_disable` char(1) DEFAULT NULL,
+  `restrict_ward_access` char(1) DEFAULT NULL,
+  `real_staff` char(1) DEFAULT NULL,
+  `restrict_clinic_access` char(1) DEFAULT NULL,
+  `no_lab_result_display` char(1) DEFAULT NULL,
+  `no_doctor_consult_display` char(1) DEFAULT NULL,
+  `no_announce_display` char(1) DEFAULT NULL,
+  `announce_read_count` int(11) DEFAULT NULL,
+  `xray_staff` char(1) DEFAULT NULL,
+  `hos_guid` varchar(38) DEFAULT NULL,
+  `lab_check_password` char(1) DEFAULT NULL,
+  `cid` varchar(13) DEFAULT NULL,
+  `hos_guid_ext` varchar(64) DEFAULT NULL,
+  `auto_logout_minute` int(11) DEFAULT NULL,
+  `iclaim_jwt` text,
+  `moph_acc_user` varchar(50) DEFAULT NULL,
+  `moph_acc_password` varchar(250) DEFAULT NULL,
+  `send_moph_otp` char(1) DEFAULT NULL,
+  PRIMARY KEY (`loginname`),
+  KEY `department` (`department`),
+  KEY `groupname` (`groupname`),
+  KEY `name` (`name`),
+  KEY `ix_doctorcode` (`doctorcode`)
+) ENGINE=MyISAM DEFAULT CHARSET=tis620;
+```
+
+| Column | Type | Description |
+|--------|------|-------------|
+| loginname | varchar(250) | ชื่อผู้ใช้ (PK) |
+| name | varchar(250) | ชื่อ-นามสกุล |
+| password | varchar(250) | รหัสผ่าน |
+| passweb | varchar(250) | รหัสผ่าน Web |
+| accessright | text | สิทธิ์การเข้าถึง |
+| department | varchar(250) | แผนก |
+| departmentposition | varchar(250) | ตำแหน่งในแผนก |
+| doctorcode | varchar(15) | FK → doctor.code |
+| drug_access_level | tinyint(4) | ระดับสิทธิ์ยา |
+| groupname | varchar(250) | กลุ่มผู้ใช้ |
+| visible_menu | text | เมนูที่มองเห็น |
+| viewallmenu | char(1) | ดูเมนูทั้งหมด (Y/N) |
+| lab_staff | char(1) | เจ้าหน้าที่ Lab (Y/N) |
+| hospital_department_id | int(11) | FK → hospital_department |
+| nhso_user | varchar(250) | User สปสช. |
+| account_disable | char(1) | ปิดการใช้งาน (Y/N) |
+| restrict_ward_access | char(1) | จำกัดการเข้าถึง Ward |
+| restrict_clinic_access | char(1) | จำกัดการเข้าถึง Clinic |
+| xray_staff | char(1) | เจ้าหน้าที่ X-Ray (Y/N) |
+| cid | varchar(13) | เลขบัตรประชาชน |
+| auto_logout_minute | int(11) | เวลา Auto logout (นาที) |
+

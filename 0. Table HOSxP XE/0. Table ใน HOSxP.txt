@@ -1,0 +1,4 @@
+SHOW CREATE TABLE ipt_chart_scan;
+SHOW CREATE TABLE patient;
+SHOW CREATE TABLE ipt;
+SHOW CREATE TABLE ipt_chart_scan_type;

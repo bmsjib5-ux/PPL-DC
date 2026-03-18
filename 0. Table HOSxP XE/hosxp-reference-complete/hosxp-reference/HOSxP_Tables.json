@@ -1,0 +1,314 @@
+{
+  "metadata": {
+    "description": "HOSxP Database Table Reference",
+    "created": "2025-12-18",
+    "version": "1.0"
+  },
+  "categories": {
+    "core_tables": {
+      "description": "ตารางหลักในระบบ HOSxP",
+      "tables": [
+        "ipt_chart_scan",
+        "patient",
+        "ipt",
+        "ipt_chart_scan_type"
+      ]
+    },
+    "login_access": {
+      "description": "ระบบ Login และสิทธิ์ผู้ใช้",
+      "officer_group": [
+        "officer_group",
+        "officer_group_module_access",
+        "officer_group_task_access"
+      ],
+      "doctor": [
+        "doctor",
+        "doctor_position",
+        "doctor_position_list",
+        "doctor_hospital_list"
+      ],
+      "officer": [
+        "officer",
+        "officer_group_list",
+        "officer_hospital_department",
+        "officer_department",
+        "opduser"
+      ],
+      "department": [
+        "kskdepartment",
+        "kskdepartment_icon"
+      ]
+    },
+    "billing": {
+      "description": "ค่าใช้จ่าย/Billing",
+      "tables": [
+        "nondrugitems",
+        "nondrugitems_type",
+        "pttype_item_price_summary",
+        "pttype_items_price",
+        "pttype_items_price_inc",
+        "pttype_items_price_tpl_list",
+        "pttype_items_price_tpl",
+        "income",
+        "sub_income",
+        "income_group",
+        "income_report2",
+        "income_discount"
+      ]
+    },
+    "pharmacy": {
+      "description": "ยา/Pharmacy",
+      "drug_items": [
+        "drugitems",
+        "drugitems_search",
+        "drugitems_pharmacology",
+        "drugitems_ref_code",
+        "drugitems_ingredient",
+        "drugitems_advice",
+        "drugitems_pttype",
+        "drugitems_property"
+      ],
+      "drug_usage": [
+        "drugusage",
+        "opi_time_code",
+        "opi_usage_code",
+        "opi_usage_unit_code",
+        "opi_frequency_code",
+        "opi_dose_usage_unit",
+        "opd_allergy_alert_type"
+      ],
+      "tmt": [
+        "tmt_gp_to_tp",
+        "tmt_sub_to_vtm",
+        "tmt_vtm_to_gp",
+        "tmt_gp_code",
+        "tmt_substance_code",
+        "tmt_tp_code",
+        "tmt_tpu_code"
+      ],
+      "drug_interaction": [
+        "drug_interaction"
+      ]
+    },
+    "laboratory": {
+      "description": "Lab",
+      "tables": [
+        "lab_form",
+        "lab_form_head",
+        "lab_form_item",
+        "lab_items",
+        "lab_items_group",
+        "lab_items_sub_group",
+        "lab_items_sub_group_list",
+        "lab_specimen_items",
+        "lab_staff",
+        "lab_items_doctor",
+        "lab_form_event",
+        "sys_lab_link",
+        "lab_items_user_group",
+        "lab_abort_type",
+        "lab_form_group_type"
+      ]
+    },
+    "xray": {
+      "description": "X-Ray",
+      "tables": [
+        "xray_form_head",
+        "xray_items",
+        "xray_items_group",
+        "xray_damage",
+        "xray_film",
+        "xray_rent_reason",
+        "xray_room"
+      ]
+    },
+    "operation": {
+      "description": "Operation/Surgery",
+      "tables": [
+        "operation_item",
+        "operation_anes_oper",
+        "operation_anes_dct_pos",
+        "operation_anes_phy_status",
+        "operation_anes_physical_status",
+        "operation_anes_technique",
+        "operation_circulation",
+        "operation_complication",
+        "operation_consciousness",
+        "operation_position",
+        "operation_recovery_activity_type",
+        "operation_recovery_dch",
+        "operation_respiration",
+        "operation_room",
+        "operation_screen_o2_sat",
+        "operation_patient_position",
+        "operation_type",
+        "operation_satf_type",
+        "operation_airway_problem",
+        "operation_wound",
+        "operation_visit_sym",
+        "oper_recovery_pat_stat_type",
+        "operation_emergency",
+        "operation_list_anes_type"
+      ]
+    },
+    "ipd": {
+      "description": "IPD/Ward",
+      "tables": [
+        "ward",
+        "roomno",
+        "roomtype",
+        "bedno",
+        "dchstts",
+        "dchtype",
+        "iptbedmove_reason",
+        "ipd_nurse_note_type"
+      ]
+    },
+    "patient_type": {
+      "description": "Patient Type/Insurance",
+      "tables": [
+        "pttype",
+        "pttype_service_charge",
+        "pttype_price_policy_type",
+        "pttype_price_group",
+        "provis_instype",
+        "pcode",
+        "pttype_nhso_subinscl"
+      ]
+    },
+    "diagnosis": {
+      "description": "ICD-10/Diagnosis",
+      "tables": [
+        "diagtype",
+        "dttm",
+        "dtarea",
+        "icd101",
+        "icd_codemap",
+        "icd10_cross_check",
+        "doctor_icd10"
+      ]
+    },
+    "appointment": {
+      "description": "Appointment",
+      "tables": [
+        "oapp_cause",
+        "oapp_cause_depcode",
+        "oapp_perform",
+        "oapp_contact",
+        "oapp_perform_depcode",
+        "oapp_grant"
+      ]
+    },
+    "nutrition": {
+      "description": "Nutrition",
+      "tables": [
+        "nutrition_food",
+        "nutrition_food_sub_day",
+        "nutrition_food_day",
+        "nutrition_food_sub_type",
+        "nutrition_food_disease",
+        "nutrition_food_supply",
+        "nutrition_food_group",
+        "nutrition_food_ingredient",
+        "nutrition_food_pur_type",
+        "nutrition_food_special",
+        "nutrition_food_unit",
+        "nutri_consult_status",
+        "nutri_consult_sub_type",
+        "nutri_consult_type"
+      ]
+    },
+    "blood_bank": {
+      "description": "Blood Bank",
+      "tables": [
+        "blb_blood_items_type",
+        "blb_bag_type",
+        "blb_blood_items",
+        "blb_centrifuge_type",
+        "blb_blood_grouping_type",
+        "blb_blood_origin_type",
+        "blb_donation_center",
+        "blb_donation_association",
+        "blb_request_type",
+        "blb_discharge_type"
+      ]
+    },
+    "psychiatry": {
+      "description": "Psychiatry",
+      "tables": [
+        "psych_acuity_type",
+        "psych_addict_cause",
+        "psych_addict_frequency",
+        "psych_addict_period",
+        "psych_addict_type",
+        "psych_addict_use",
+        "psych_assess_answer",
+        "psych_assess_bdi_type",
+        "psych_assess_cdi_type",
+        "psych_assess_disabled_level",
+        "psych_assess_iq_level",
+        "psych_assess_mmse_type",
+        "psych_assess_question",
+        "psych_assess_setting",
+        "psych_assess_setting_type",
+        "psych_assess_topic",
+        "psych_items"
+      ]
+    },
+    "vaccine": {
+      "description": "Vaccine",
+      "tables": [
+        "person_vaccine",
+        "epi_vaccine",
+        "wbc_vaccine",
+        "student_vaccine"
+      ]
+    },
+    "master_data": {
+      "description": "Master Data",
+      "tables": [
+        "religion",
+        "pname",
+        "education",
+        "thaiaddress",
+        "hospcode",
+        "holiday",
+        "visit_time_type",
+        "visit_type",
+        "scan_type",
+        "smoking_type",
+        "drinking_type"
+      ]
+    },
+    "opd_screen": {
+      "description": "OPD Screen/PE",
+      "tables": [
+        "opdscreen_fp_type",
+        "opdscreen_advice_item",
+        "ovstist",
+        "ovstost",
+        "pe_image_list",
+        "cc_code",
+        "pe_code",
+        "history_list",
+        "pe_normal_type",
+        "vital_sign"
+      ]
+    },
+    "system": {
+      "description": "System Settings",
+      "tables": [
+        "system_setting_list",
+        "system_setting_package",
+        "system_setting_module",
+        "hospital_department",
+        "spclty",
+        "clinic",
+        "printserver_list",
+        "reporttemplate",
+        "reporttemplate_print",
+        "reporttemplate_parameter"
+      ]
+    }
+  }
+}

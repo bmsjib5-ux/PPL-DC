@@ -1,0 +1,17 @@
+=== สถิติ Database dbtest3 ===
+วันที่ Export: 18/12/2025
+Server: MariaDB 10.0.17
+จำนวนตาราง: 6564
+จำนวนบรรทัด SQL: 157,333
+
+=== หมวดหมู่ตาราง (เบื้องต้น) ===
+IPT (ผู้ป่วยใน): 156
+OPD (ผู้ป่วยนอก): 247
+Drug (ยา): 141
+Lab: 148
+Xray: 61
+Patient: 220
+Doctor: 78
+Officer: 26
+Ward: 7
+Accident: 19
